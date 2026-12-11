@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🎉 Event Management Platform (Next.js)
 
-## Getting Started
+A full-stack event platform built with the **Next.js App Router**: browse events, sign in with Google or email, and create and manage your own events.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
+![NextAuth](https://img.shields.io/badge/NextAuth.js-000000?style=flat-square)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+## ✨ Features
+
+- 🔐 **Authentication** with NextAuth (Google) and Firebase, including login and register pages
+- 📅 **Events** — public event list and detail pages
+- ➕ **Add event** and 🗂️ **Manage events** pages, protected for signed-in users
+- ℹ️ About and contact pages, shared navbar and footer
+- 🔔 Toast notifications and a responsive Tailwind UI
+
+## 🗺️ Pages
+
+| Route | Page |
+| --- | --- |
+| `/` | Home |
+| `/events`, `/events/[id]` | Event list and details |
+| `/login`, `/register` | Authentication |
+| `/add-event` 🔒 | Create an event |
+| `/manage-events` 🔒 | Edit or delete your events |
+| `/about`, `/contact` | Information pages |
+
+## 🚀 Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/RAYHAN1812/event-management-mine.git
+cd event-management-mine
+npm install
+npm run dev   # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Create `.env.local`:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+| Variable | Description |
+| --- | --- |
+| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | Google OAuth credentials for NextAuth |
+| `NEXT_PUBLIC_API_URL` | URL of the [events API server](https://github.com/RAYHAN1812/next-js-server) |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Tech stack
 
-## Learn More
+Next.js · React · Tailwind CSS · NextAuth.js · Firebase · Axios · react-hot-toast · react-icons
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<p align="center">Built by <a href="https://github.com/RAYHAN1812">Md Rayhan</a> · <a href="https://www.linkedin.com/in/md-rayhan-96212b1b7/">LinkedIn</a></p>
